@@ -1,6 +1,5 @@
 {
-  "version": "1.5.6",
-  "crx": "https://github.com/Uzserhio/reports-system/releases/download/v1.5.6/docs-panel.crx",
-  "zipUrl": "https://github.com/Uzserhio/reports-system/releases/download/installer/docs-panel.zip",
-  "notes": "v1.5.6 — мастер переоформления на всю высоту панели (список шагов больше, ничего не обрезается), карточка билета выше."
+  "version": "1.7.1",
+  "zipUrl": "",
+  "notes": "B2B: кнопка «⬇ Билет PDF» на каждого пассажира в деталях заказа; ссылка собирается автоматически, если билет не выписан — без № билета"
 }
