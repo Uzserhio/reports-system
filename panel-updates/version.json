@@ -1,5 +1,5 @@
 {
-  "version": "1.7.3",
+  "version": "1.7.4",
   "zipUrl": "https://github.com/Uzserhio/reports-system/releases/download/installer/docs-panel.zip",
-  "notes": "Обновление стало проще: «Обновить сейчас» подскажет по-человечески, что происходит; закрывать Chrome не нужно — панель перезапустится и вкладки обновятся сами"
+  "notes": "Сообщение вместо «Chrome: throttled»: обновление придёт само, ускорить — перезапуск Chrome"
 }
